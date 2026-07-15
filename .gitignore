@@ -1,0 +1,22 @@
+# Secrets
+secrets.h
+.env
+
+# Qt build output
+build/
+build-*/
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# Qt Creator
+.qtcreator/
+CMakeLists.txt.user
+
+# Android
+android/build/
+android-build/
+
+# OS
+.DS_Store
+Thumbs.db
